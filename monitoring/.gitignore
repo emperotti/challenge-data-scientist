@@ -1,0 +1,4 @@
+model.pkl
+batch_records.json
+__pycache__/
+.ipynb_checkpoints/
